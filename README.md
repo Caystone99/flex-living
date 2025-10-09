@@ -119,7 +119,8 @@ npm run dev
 - **Frontend:** Next.js, React, TailwindCSS
 - **Backend:** Next.js API Routes (Node.js, Axios)
 - **Data Storage:** Local JSON (`/db/properties.json`, `/db/reviews.json`)
-- **Deployment:** Ready for Vercel / Netlify
+- **Deployment:** Ready for Vercel
+- **AI Tool:** GPT 4, only used for code formatting, and not code generation
 
 ---
 
@@ -134,7 +135,6 @@ npm run dev
 | `/api/reviews`          | GET    | Fetch all reviews (Hostaway or fallback)          |
 | `/api/reviews/[id]`     | GET    | Fetch reviews by property ID                      |
 | `/api/reviews/update`   | POST   | Toggle review visibility (published/unpublished)  |
-| `/api/reviews/hostaway` | GET    | Mocked Hostaway data normalization endpoint       |
 
 **API Fallback Logic:**  
 Each endpoint attempts to fetch from Hostaway API.  
